@@ -1,13 +1,13 @@
 site:
   id: chatgpt-codex-cn
-  name: GPT 续费指南
-  shortName: GPT 续费指南
+  name: 小雄AI服务
+  shortName: 小雄AI服务
   domain: gptaixufei.com
   baseUrl: https://gptaixufei.com
   basePath: /
   publicUrl: https://gptaixufei.com/
-  brand: GPT 续费指南
-  conversionUrl: https://gptaixufei.com/
+  brand: 小雄AI服务
+  conversionUrl: https://cwxaichong.com/#pricing
   status: active
   publishMethod: git_cloudflare_pages
   adminUrl: https://seo.gptaixufei.com/
@@ -15,7 +15,7 @@ site:
   base: /
   language: zh-CN
   locale: zh_CN
-  description: 独立中文教程：ChatGPT Plus 首次开通、续费失败与付款后权益排查。
+  description: 小雄AI服务：ChatGPT、Gemini 和 Grok 的中文充值、续费及到账排查教程。
   logo: /images/site-logo.svg
   favicon: /favicon/favicon.svg
 
@@ -28,16 +28,16 @@ brand:
   borderColor: '#d7e2dc'
 
 organization:
-  name: GPT 续费指南
+  name: 小雄AI服务
   legalName: gptaixufei.com
-  description: 提供 ChatGPT 订阅与账单排查的独立中文教程。
+  description: 提供 AI 会员充值、续费与账单排查的独立中文教程。
   logo: /images/site-logo.svg
   email: editor@gptaixufei.com
 
 seo:
-  defaultTitle: ChatGPT 充值与续费中文指南
-  titleTemplate: '%s | GPT 续费指南'
-  defaultDescription: 独立中文教程：ChatGPT Plus 首次开通、续费失败与付款后权益排查。
+  defaultTitle: AI 会员充值与续费｜小雄AI服务
+  titleTemplate: '%s | 小雄AI服务'
+  defaultDescription: 小雄AI服务：ChatGPT、Gemini 和 Grok 的中文充值、续费及到账排查教程。
   defaultOgImage: /images/knowledge-network.webp
   twitterCard: summary_large_image
   canonical: auto
@@ -49,8 +49,14 @@ navigation:
   header:
     - label: 首页
       url: /
-    - label: 全部教程
-      url: /guides/
+    - label: ChatGPT
+      url: /#pricing-chatgpt
+    - label: Gemini
+      url: /#pricing-gemini
+    - label: Grok
+      url: /#pricing-grok
+    - label: 教程专栏
+      url: /#guides
   footer:
     - label: 首页
       url: /
@@ -58,8 +64,8 @@ navigation:
       url: /guides/
 
 content:
-  author: GPT 续费指南
-  publisher: GPT 续费指南
+  author: 小雄AI服务
+  publisher: 小雄AI服务
   defaultConversionLevel: none
   showLastUpdated: true
   showSources: true

@@ -11,7 +11,7 @@ import { withBasePath } from '../utils/url';
         <span>{siteConfig.site.name}</span>
       </a>
       <p>{siteConfig.site.description}</p>
-      <p class="footer-note">当前站点内容正在重新整理。</p>
+      {siteConfig.site.status !== "active" && <p class="footer-note">当前站点内容正在重新整理。</p>}
     </div>
     <nav aria-label="页脚导航">
       {siteConfig.navigation.footer.map((item) => <a href={withBasePath(item.url)}>{item.label}</a>)}
@@ -19,6 +19,6 @@ import { withBasePath } from '../utils/url';
   </div>
   <div class="container footer-bottom">
     <span>© {new Date().getFullYear()} {siteConfig.organization.name}</span>
-    <span>内容重新整理中</span>
+    <span>{siteConfig.site.status === "active" ? "独立指南" : "内容重新整理中"}</span>
   </div>
 </footer>
