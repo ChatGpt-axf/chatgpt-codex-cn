@@ -43,13 +43,20 @@ const toc = headings.filter((heading) => heading.depth === 2 || heading.depth ==
         </div>
       </header>
 
+      {siteConfig.features.tableOfContents && toc.length > 0 && (
+        <details class="mobile-article-toc">
+          <summary>本文目录</summary>
+          <ol>{toc.filter((heading) => heading.depth === 2).map((heading) => <li><a href={`#${heading.slug}`}>{heading.text}</a></li>)}</ol>
+        </details>
+      )}
+
       <section class="direct-answer" aria-labelledby="direct-answer-heading">
-        <h2 id="direct-answer-heading">直接答案</h2>
+        <h2 id="direct-answer-heading">先看结论</h2>
         <p>{data.directAnswer}</p>
       </section>
 
       <section class="takeaways" aria-labelledby="takeaways-heading">
-        <h2 id="takeaways-heading">核心结论</h2>
+        <h2 id="takeaways-heading">操作要点</h2>
         <ul>{data.keyTakeaways.map((item) => <li>{item}</li>)}</ul>
       </section>
 
@@ -120,7 +127,7 @@ const toc = headings.filter((heading) => heading.depth === 2 || heading.depth ==
   {siteConfig.features.relatedContent && siteConfig.content.showRelatedArticles && related.length > 0 && (
     <section class="related-section" aria-labelledby="related-heading">
       <div class="section-heading">
-        <div><span class="eyebrow">Topic Cluster</span><h2 id="related-heading">相关主题</h2></div>
+        <div><span class="eyebrow">继续阅读</span><h2 id="related-heading">相关主题</h2></div>
       </div>
       <div class="card-grid">{related.map((item) => <ContentCard entry={item} />)}</div>
     </section>

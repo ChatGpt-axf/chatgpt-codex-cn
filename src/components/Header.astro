@@ -1,5 +1,5 @@
 ---
-import { siteConfig } from '../config/site';
+import { siteAllowsIndexing, siteConfig } from '../config/site';
 import { withBasePath } from '../utils/url';
 ---
 
@@ -12,6 +12,7 @@ import { withBasePath } from '../utils/url';
     <nav class="desktop-nav" aria-label="主导航">
       {siteConfig.navigation.header.map((item) => <a href={withBasePath(item.url)}>{item.label}</a>)}
     </nav>
+    {siteAllowsIndexing() && siteConfig.site.conversionUrl.startsWith("https://") && <a class="header-recharge" href={siteConfig.site.conversionUrl} rel="sponsored noopener">查看套餐</a>}
     <details class="mobile-nav">
       <summary aria-label="打开导航"><span aria-hidden="true">☰</span><span class="sr-only">菜单</span></summary>
       <nav aria-label="移动端主导航">

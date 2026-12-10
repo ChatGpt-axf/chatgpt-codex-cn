@@ -20,12 +20,12 @@ site:
   favicon: /favicon/favicon.svg
 
 brand:
-  primaryColor: '#087f5b'
-  secondaryColor: '#1769aa'
-  backgroundColor: '#f7faf8'
-  textColor: '#17221d'
-  mutedColor: '#5f6f67'
-  borderColor: '#d7e2dc'
+  primaryColor: '#181b20'
+  secondaryColor: '#2858a8'
+  backgroundColor: '#ffffff'
+  textColor: '#181b20'
+  mutedColor: '#505965'
+  borderColor: '#dfe3e9'
 
 organization:
   name: 小雄AI服务

@@ -15,9 +15,9 @@ export async function getStaticPaths() {
 
 const { collection } = Astro.props as { collection: ContentCollection };
 const entries = (await getPublishedContent()).filter((entry) => entry.collection === collection);
-const title = COLLECTION_LABELS[collection];
+const title = collection === "guides" ? "教程专栏" : COLLECTION_LABELS[collection];
 const descriptions: Record<ContentCollection, string> = {
-  guides: '围绕 AI 工具真实使用任务整理的分步指南，包含适用场景、操作方法、注意事项与可靠来源。',
+  guides: '按 ChatGPT、Gemini 和 Grok 找中文充值教程，了解如何开通会员、续费和查询到账。',
   comparisons: '从使用目标、能力边界与选择条件出发，对比相关 AI 产品与功能，避免只看单一参数。',
   problems: '针对常见报错、限制和使用障碍提供可验证的排查路径，并标明可能变化的产品条件。',
   faq: '集中回答 ChatGPT、Codex 等 AI 工具的高频问题，并链接到可继续深入阅读的完整主题。',
@@ -44,4 +44,4 @@ const breadcrumbs = [{ name: '首页', path: '/' }, { name: title, path }];
   </div>
 </BaseLayout>
 
-<style>.listing-section { padding-block: 42px; }</style>
+<style>.listing-section { padding-block: 28px 40px; } @media(min-width:900px){ .listing-section :global(.card-grid){ grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; } }</style>

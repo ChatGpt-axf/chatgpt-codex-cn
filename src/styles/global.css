@@ -136,3 +136,41 @@ button, input { font: inherit; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+/* 内页沿用首页的浅色底、黑色主按钮和细边框。 */
+.site-header { position: static; background: #fff; backdrop-filter: none; }
+.header-inner { gap: 14px; }
+.header-inner .brand img,.footer-brand img { filter: grayscale(1) brightness(.72); width: 31px; height: 31px; border-radius: 8px; }
+.desktop-nav { margin-inline: auto; color: var(--color-muted); }
+.header-recharge { min-height: 42px; padding: .45em .92em; display: inline-flex; align-items: center; justify-content: center; border-radius: 9px; background: var(--color-text); color: #fff; font-weight: 750; text-decoration: none; white-space: nowrap; }
+.header-recharge:hover { background: #333942; }
+.site-footer { background: #f7f8fa; }
+.breadcrumbs { padding-block: 16px; }
+.article-header { padding: 12px 0 22px; }
+.article-header .eyebrow { display:inline-flex; padding: 3px 10px; border: 1px solid var(--color-border); border-radius: 999px; color: var(--color-muted); letter-spacing: 0; }
+.article-header h1 { font-size: clamp(1.8rem,4vw,3rem); font-weight: 820; line-height: 1.22; text-wrap: balance; }
+.article-description { font-size: 1rem; margin-block: 12px; }
+.article-byline { gap: 4px 14px; }
+.direct-answer,.takeaways,.toc,.mobile-article-toc { background: #f7f8fa; border: 1px solid var(--color-border); border-radius: 12px; }
+.direct-answer { border-inline-start: 3px solid #181b20; }
+.direct-answer,.takeaways { margin-block: 20px; padding: clamp(14px,3vw,22px); }
+.article-body h2 { font-size: clamp(1.25rem,2.6vw,1.62rem); margin-top: 1.8em; }
+.article-body blockquote,.article-body code:not(pre code),.article-body th { background: #f6f8fb; }
+.article-body [id] { scroll-margin-top: 24px; }
+.mobile-article-toc { margin-block: 18px; padding: 10px 14px; }
+.mobile-article-toc summary { cursor: pointer; font-weight: 750; }
+.mobile-article-toc ol { margin: 7px 0; padding-left: 1.2rem; }
+.toc { display:none; }
+.content-card { padding: 0; overflow: hidden; border-radius: 14px; }
+.guide-card-copy { padding: 18px 20px 20px; }
+.guide-card-cover { position: relative; isolation:isolate; min-height: 130px; display:flex; flex-direction:column; justify-content:space-between; padding:18px 20px; color: #2a3852; background: linear-gradient(130deg,#f3f6fc,#e1e9f5); overflow:hidden; }
+.guide-card-cover::after { content:""; position:absolute; z-index:-1; right:-34px; top:-60px; width:225px; height:225px; transform: rotate(18deg); border:1px solid currentColor; border-radius:40%; opacity:.13; box-shadow: 0 0 0 16px #52658021,0 0 0 35px #52658012; }
+.guide-card-cover span { font-size:.8rem; font-weight:700; }
+.guide-card-cover strong { font-size:1.8rem; font-weight:850; letter-spacing:-.025em; line-height:1.12; }
+[data-product="gemini"] .guide-card-cover { background:linear-gradient(130deg,#f7f4fe,#eae1f5);color:#473365; }
+[data-product="grok"] .guide-card-cover { background:linear-gradient(130deg,#f5f7f9,#e2e7ec);color:#283442; }
+.card-meta span { padding: 1px 8px; border:1px solid var(--color-border); background:#f7f8fa; border-radius:999px; }
+.page-header { padding-block: 25px 28px; }
+.page-header h1 { font-weight: 820; }
+@media (min-width:900px){ .toc{display:block;top:24px;}.mobile-article-toc{display:none}.article-grid{grid-template-columns:minmax(0,750px) minmax(190px,250px);justify-content:start;column-gap:clamp(24px,5vw,64px)} }
+@media (max-width:410px){ .header-inner{gap:8px}.header-recharge{padding-inline:.64em;font-size:.875rem}.header-inner .brand{gap:6px;font-size:.96rem}.header-inner .brand img{width:26px;height:26px} }
