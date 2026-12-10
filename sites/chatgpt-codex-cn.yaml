@@ -1,21 +1,21 @@
 site:
   id: chatgpt-codex-cn
-  name: gptaixufei.com
-  shortName: gptaixufei.com
+  name: GPT 续费指南
+  shortName: GPT 续费指南
   domain: gptaixufei.com
   baseUrl: https://gptaixufei.com
   basePath: /
   publicUrl: https://gptaixufei.com/
-  brand: gptaixufei.com
+  brand: GPT 续费指南
   conversionUrl: https://gptaixufei.com/
-  status: setup
+  status: active
   publishMethod: git_cloudflare_pages
   adminUrl: https://seo.gptaixufei.com/
   url: https://gptaixufei.com
   base: /
   language: zh-CN
   locale: zh_CN
-  description: 本站原有内容已清空，后续将根据新的主题定位、栏目结构和文章计划重新上线。
+  description: 独立中文教程：ChatGPT Plus 首次开通、续费失败与付款后权益排查。
   logo: /images/site-logo.svg
   favicon: /favicon/favicon.svg
 
@@ -28,34 +28,38 @@ brand:
   borderColor: '#d7e2dc'
 
 organization:
-  name: gptaixufei.com
+  name: GPT 续费指南
   legalName: gptaixufei.com
-  description: 站点内容正在重新整理。
+  description: 提供 ChatGPT 订阅与账单排查的独立中文教程。
   logo: /images/site-logo.svg
   email: editor@gptaixufei.com
 
 seo:
-  defaultTitle: gptaixufei.com - 内容整理中
-  titleTemplate: '%s | gptaixufei.com'
-  defaultDescription: 本站原有内容已清空，后续将根据新的主题定位、栏目结构和文章计划重新上线。
+  defaultTitle: ChatGPT 充值与续费中文指南
+  titleTemplate: '%s | GPT 续费指南'
+  defaultDescription: 独立中文教程：ChatGPT Plus 首次开通、续费失败与付款后权益排查。
   defaultOgImage: /images/knowledge-network.webp
   twitterCard: summary_large_image
   canonical: auto
   indexNowEnabled: false
-  siteUpdated: 2026-09-01
+  siteUpdated: 2026-12-10
   aiCrawlerPolicy: allow
 
 navigation:
   header:
     - label: 首页
       url: /
+    - label: 全部教程
+      url: /guides/
   footer:
     - label: 首页
       url: /
+    - label: 全部教程
+      url: /guides/
 
 content:
-  author: gptaixufei.com
-  publisher: gptaixufei.com
+  author: GPT 续费指南
+  publisher: GPT 续费指南
   defaultConversionLevel: none
   showLastUpdated: true
   showSources: true
