@@ -112,15 +112,15 @@ searchEngines:
     verificationCode: ''
     verification: *emptyVerification
   so360:
-    enabled: false
+    enabled: true
     verificationCode: ''
     verification: *emptyVerification
   sogou:
-    enabled: false
+    enabled: true
     verificationCode: ''
     verification: *emptyVerification
   shenma:
-    enabled: false
+    enabled: true
     verificationCode: ''
     verification: *emptyVerification
   ai:
