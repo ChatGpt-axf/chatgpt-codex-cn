@@ -110,7 +110,13 @@ searchEngines:
   baidu:
     enabled: true
     verificationCode: ''
-    verification: *emptyVerification
+    verification:
+      method: meta
+      metaName: baidu-site-verification
+      value: codeva-KCWcZVDKrM
+      fileName: ''
+      fileContent: ''
+      dnsRecord: ''
   so360:
     enabled: true
     verificationCode: ''
