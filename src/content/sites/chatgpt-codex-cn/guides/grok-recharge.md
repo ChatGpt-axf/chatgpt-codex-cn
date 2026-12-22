@@ -1,10 +1,10 @@
 ---
 {
   "title": "Grok 怎么充值？网页订阅、旧会员与到账查询",
-  "description": "Grok 会员网页开通教程：区分新订阅和已有 SuperGrok、X Premium，按原渠道查账单，避免重复购买。",
+  "description": "Grok 会员网页开通、旧 SuperGrok 与 X Premium 切换教程：核对订阅权益、旧账单和原续费渠道，避免重复购买。",
   "slug": "grok-recharge",
   "date": "2026-12-10",
-  "updated": "2026-12-10",
+  "updated": "2026-12-22",
   "category": "Grok 充值",
   "tags": [
     "Grok"
@@ -29,7 +29,8 @@
   "directAnswer": "想给 Grok 充值，先看当前账号有没有会员，再去结账。 按官方说明，新自助用户从 The X Subscription 选套餐；已有 SuperGrok 或 X Premium 的用户，可以先核对当前权益，不必为了页面名称变了就再买一份。",
   "keyTakeaways": [
     "区分新版 The X Subscription、原有会员和 API 账单。",
-    "已经付款时，先回原渠道核对账单和使用账号。"
+    "已经付款时，先回原渠道核对账单和使用账号。",
+    "旧会员切换为 The X Subscription 是可选操作；使用 Google Play 的读者切换后还要核对旧订阅是否续费。"
   ],
   "sources": [
     {
@@ -49,12 +50,30 @@
       "url": "https://docs.grok.com/grok/faq",
       "publisher": "Grok 官方文档",
       "accessed": "2026-12-10"
+    },
+    {
+      "title": "是否必须切换新版订阅",
+      "url": "https://docs.grok.com/x-subscription/do-i-have-to-switch",
+      "publisher": "Grok 官方文档",
+      "accessed": "2026-12-22"
+    },
+    {
+      "title": "合并订阅的资格和费用处理",
+      "url": "https://docs.grok.com/x-subscription/eligibility",
+      "publisher": "Grok 官方文档",
+      "accessed": "2026-12-22"
+    },
+    {
+      "title": "Google Play 旧订阅管理",
+      "url": "https://docs.grok.com/x-subscription/google-play",
+      "publisher": "Grok 官方文档",
+      "accessed": "2026-12-22"
     }
   ],
   "faq": [
     {
       "question": "已有 SuperGrok，看到新版入口需要立刻再订吗？",
-      "answer": "先检查原有会员是否有效以及实际权益，不要仅因为入口或套餐命名发生变化就重复购买。"
+      "answer": "不必立即重复购买。符合条件的个人用户可以自行选择是否切换；不切换时原订阅照常按现有设置管理，完成切换后客服无法撤回。"
     }
   ]
 }
@@ -73,6 +92,16 @@
 ## 三、旧会员、手机内购或第三方订单怎么查？
 
 旧版网页 SuperGrok 先查 Grok 网页的账单；苹果或 Google Play 购买的，先用付款时的商店账号查看订阅；原来从 X 开通的 X Premium，回 X 的会员设置核对。第三方订单仍找原商家。**付款通知到了但会员没变时，先检查原订单与登录账号，不要在另一个渠道再付一笔。**
+
+## 四、已有旧会员，什么时候需要切换？
+
+如果原来的 SuperGrok 或 X Premium 仍然有效，先对照新版套餐是否真的包含你需要的功能。按 [Grok 官方切换说明](https://docs.grok.com/x-subscription/do-i-have-to-switch)，符合条件的个人用户可以选择不切换，旧套餐会继续按原设置生效，除非自己变更或取消。
+
+准备换成 The X Subscription 时，先确认账号可以合并、实际扣款、旧套餐如何处理，以及下次续费金额。不同渠道的退款和旧订阅处理方式可能不同，以结账页面及[合并资格说明](https://docs.grok.com/x-subscription/eligibility)为准。**一旦切换完成，客服无法帮你撤回这次切换。**
+
+原来通过 Google Play 开通 Grok、Grok Bot 或 X Premium 的用户，完成切换后还应打开原 Google Play 账号的「付款和订阅 → 订阅」，查看旧会员状态。只有旧订阅仍显示会续订时，才在 Google Play 取消旧订阅；不要取消刚开通的新套餐。详见 [Grok 的 Google Play 订阅说明](https://docs.grok.com/x-subscription/google-play)。
+
+例如原会员还有效，只想了解新版价格，可以先查看套餐，不必直接切换。如果确实完成了切换，就同时检查新版账单和旧渠道的续费状态，避免两份扣款。
 
 如需比较商家方案，可以 [到充值网站核对 Grok 套餐](https://cwxaichong.com/#pricing)。这是第三方推广链接，不是 Grok 或 X 官方结账页。以实际商品页为准，不传密码、验证码、Cookie 或授权令牌。
 
