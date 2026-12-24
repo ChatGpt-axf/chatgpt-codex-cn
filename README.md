@@ -1,22 +1,15 @@
-# gptaixufei.com
+# 小雄AI服务｜独立站维护
 
-Astro static site shell for `gptaixufei.com`.
+正式站：https://gptaixufei.com/。本站提供 ChatGPT、Gemini、Grok 的中文充值、续费与到账排查指南。[查看充值套餐](https://cwxaichong.com/)进入独立服务网站，不是产品官方结账页。
 
-## Status
+## 当前站点
 
-- Site ID: `chatgpt-codex-cn`
-- Site type: content site
-- Language: `zh-CN`
-- Site status: setup
-- Public content: cleared
-- Indexing: disabled through `noindex` and `robots.txt`
-- Search submission: disabled
-- Domain: `gptaixufei.com`
-- Conversion URL: not used on the public content site
+- 站点 ID：`chatgpt-codex-cn`，状态：active，语言：zh-CN。
+- 站点配置：`sites/chatgpt-codex-cn.yaml`。
+- 站点内容：`src/content/sites/chatgpt-codex-cn/`。
+- 公开已发布内容可抓取；草稿、后台及保护路径不开放。保持现行 robots、canonical、sitemap 和审核规则。
 
 ## Cloudflare Pages
-
-Use these settings when connecting the GitHub repository:
 
 ```text
 Framework preset: Astro
@@ -27,23 +20,13 @@ Production branch: main
 Node.js version: 22
 ```
 
-Cloudflare Pages is expected to deploy the `main` branch. Keep the site in setup mode until new content is ready.
+## 本地验证与发布
 
-## Local Verification
+先读 AGENTS.md、CONTENT_GUIDE.md 及相关 SEO/GEO 规则。新页面默认 draft/noindex，经人工审核和完整构建检查后方可公开。本地使用实际内容规划和关键词输入：
 
 ```sh
-npm install
-npm run build
+npm ci
+npm run publish:prepare
 ```
 
-The build command uses the local site configuration file:
-
-```text
-sites/chatgpt-codex-cn.yaml
-```
-
-The public URL is `https://gptaixufei.com/`. Keep `site.status: setup` and `noindex` until new content is ready.
-
-## Content Scope
-
-The previous public content has been removed. New topics, categories, articles, and conversion rules should be defined before publishing fresh content.
+发布准备流程仅生成待提交 URL 清单，不表示已向搜索引擎提交。生产部署后核对正式页面、canonical、robots 和 sitemap。抓取、提交和收录分别核验，不承诺排名或索引。
