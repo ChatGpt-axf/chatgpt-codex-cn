@@ -1,10 +1,10 @@
 ---
 {
   "title": "Grok 怎么充值？网页订阅、旧会员与到账查询",
-  "description": "Grok 会员网页开通、旧 SuperGrok 与 X Premium 切换教程：核对订阅权益、旧账单和原续费渠道，避免重复购买。",
+  "description": "Grok 网页开通、旧会员切换和到账查询教程：按原付款渠道核对升级降级生效日、旧账单及续费状态，避免重复购买。",
   "slug": "grok-recharge",
   "date": "2026-12-10",
-  "updated": "2026-12-22",
+  "updated": "2026-12-25",
   "category": "Grok 充值",
   "tags": [
     "Grok"
@@ -30,7 +30,8 @@
   "keyTakeaways": [
     "区分新版 The X Subscription、原有会员和 API 账单。",
     "已经付款时，先回原渠道核对账单和使用账号。",
-    "旧会员切换为 The X Subscription 是可选操作；使用 Google Play 的读者切换后还要核对旧订阅是否续费。"
+    "旧会员切换为 The X Subscription 是可选操作；使用 Google Play 的读者切换后还要核对旧订阅是否续费。",
+    "新版个人会员升降档先回原付款渠道，确认实际扣款、变化生效日和剩余价值。"
   ],
   "sources": [
     {
@@ -68,6 +69,18 @@
       "url": "https://docs.grok.com/x-subscription/google-play",
       "publisher": "Grok 官方文档",
       "accessed": "2026-12-22"
+    },
+    {
+      "title": "个人套餐升级与降级",
+      "url": "https://docs.grok.com/x-subscription/upgrade-or-downgrade",
+      "publisher": "Grok 官方文档",
+      "accessed": "2026-12-25"
+    },
+    {
+      "title": "取消新版订阅",
+      "url": "https://docs.grok.com/x-subscription/cancel",
+      "publisher": "Grok 官方文档",
+      "accessed": "2026-12-25"
     }
   ],
   "faq": [
@@ -102,6 +115,20 @@
 原来通过 Google Play 开通 Grok、Grok Bot 或 X Premium 的用户，完成切换后还应打开原 Google Play 账号的「付款和订阅 → 订阅」，查看旧会员状态。只有旧订阅仍显示会续订时，才在 Google Play 取消旧订阅；不要取消刚开通的新套餐。详见 [Grok 的 Google Play 订阅说明](https://docs.grok.com/x-subscription/google-play)。
 
 例如原会员还有效，只想了解新版价格，可以先查看套餐，不必直接切换。如果确实完成了切换，就同时检查新版账单和旧渠道的续费状态，避免两份扣款。
+
+## 五、Grok 已有新版会员，升级或降级什么时候扣钱？
+
+下面仅适用于已经使用新版 The X Subscription 的个人会员，不是旧版 SuperGrok 合并流程。先回目前为你扣费的平台，而不是另外开一份订阅。
+
+| 原扣款渠道 | 升到更高档 | 降到较低档 |
+| --- | --- | --- |
+| 网页直接订阅 | 新档位立即生效，付款前核对剩余账期如何折算 | 确认页显示变化及下次费用，以实际提示为准 |
+| 苹果应用内购 | 苹果确认后生效 | 当前权益保留至本账期结束，新账期按较低档扣款 |
+| Google Play 内购 | Google Play 确认新购买后生效 | 先核对商店确认页列出的生效时间 |
+
+例如你这个月已买 Plus，后来需要更多功能，先在原渠道查看升级选项并把「新档位、今天实付、何时生效、下次续费」四项记下来，未确认前不要再从网页或别的商店下单。降档也不代表一定会立即退回差价。详见 [官方升降档规则](https://docs.grok.com/x-subscription/upgrade-or-downgrade)。
+
+若只想停止下次续费，请在原扣费平台取消；从 X 或 Google Play 购买的新订阅仍到对应平台管理。网页直接订阅在 [Grok 账单页](https://grok.com/dashboard/billing) 打开当前套餐选项。仍单独由苹果扣费的 Grok Build 订阅也需要单独管理。取消新版会员不会拆分已合并的账号或恢复原 SuperGrok/X Premium 套餐。参考 [官方取消订阅说明](https://docs.grok.com/x-subscription/cancel)。
 
 如需比较商家方案，可以 [到充值网站核对 Grok 套餐](https://cwxaichong.com/#pricing)。这是第三方推广链接，不是 Grok 或 X 官方结账页。以实际商品页为准，不传密码、验证码、Cookie 或授权令牌。
 
