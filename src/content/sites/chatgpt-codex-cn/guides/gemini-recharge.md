@@ -1,10 +1,10 @@
 ---
 {
   "title": "Gemini 怎么充值？Google AI 会员开通与账号核对",
-  "description": "Gemini 会员充值前如何核对 Google AI 套餐、个人账号与家庭共享权益，了解 Google One 开通步骤及付款后到账查询方法。",
+  "description": "Gemini 会员充值前核对 Google AI 套餐、个人账号、家庭共享与已有 Google One 存储方案，了解开通、升级和到账查询方法。",
   "slug": "gemini-recharge",
   "date": "2026-12-10",
-  "updated": "2026-12-23",
+  "updated": "2026-12-28",
   "category": "Gemini 充值",
   "tags": [
     "Gemini"
@@ -30,7 +30,8 @@
   "keyTakeaways": [
     "个人会员先核对 Gemini 与 Google One 使用的 Google 账号是否一致。",
     "已有家庭共享时，先检查个人账号权益及家庭共用额度，再决定是否单独购买。",
-    "结账前看清套餐名、首期和续费金额。"
+    "结账前看清套餐名、首期和续费金额。",
+    "已有 Google One 存储会员，先比较新旧套餐费用、生效时间及剩余存储额度。"
   ],
   "sources": [
     {
@@ -62,6 +63,18 @@
       "url": "https://support.google.com/googleone/answer/16287445?hl=zh-Hans",
       "publisher": "Google",
       "accessed": "2026-12-23"
+    },
+    {
+      "title": "Google One 更改方案与存储空间排查",
+      "url": "https://support.google.com/googleone/answer/9003633",
+      "publisher": "Google",
+      "accessed": "2026-12-28"
+    },
+    {
+      "title": "Google One 购买、取消与退款规则",
+      "url": "https://support.google.com/googleone/answer/2736362?hl=en-en",
+      "publisher": "Google",
+      "accessed": "2026-12-28"
     }
   ],
   "faq": [
@@ -72,6 +85,10 @@
     {
       "question": "家里已经开通 Google AI Pro，我需要再买一份吗？",
       "answer": "如果你符合家庭共享资格且本人账号已获得所需权益，不一定需要单独购买。先检查 Gemini 权益与 Google Flow 等产品的家庭共用限额；共享点数不足时，由方案管理员核对补点或升级资格。"
+    },
+    {
+      "question": "已经买了 Google One 存储会员，开通 Gemini AI Pro 前需要取消吗？",
+      "answer": "不必先取消。先在原订阅渠道查看能否变更现有方案，核对新套餐的存储额度、生效时间及旧套餐余款处理方式；跨渠道购入前查清原订阅和未结账单。"
     }
   ]
 }
@@ -97,6 +114,18 @@
 4. 确认 Google 账号和付款条件没问题，再按页面提示付款。保存订单确认邮件或购买凭证。
 
 如果尚未选购，可先[查看充值套餐](https://cwxaichong.com/)，与 Google One 官方结账页面分别核对，确认所需方案、总价、交付方式、适用条件及售后规则后再决定。看不清商品对应哪个 Google AI 方案就先别付款；不要向商家交出 Google 密码、验证码或会话令牌。
+
+### 已有 Google One 存储会员，升级 AI Pro 要重新买吗？
+
+如果你已经在为 Gmail、云端硬盘或 Google 相册的存储空间付费，不妨先打开 [Google One](https://one.google.com/)，在管理会员中查看可变更的方案。以当前账号实际显示的套餐为准，核对三个信息：
+
+- **实付金额与余款**：通过 Google Play 购买的旧方案升级时，新方案可能立即生效并收取全价；原方案剩余价值可能折算为额外使用天数或部分退款，取决于变更类型。不要把旧套餐剩余价值一律当作结账立减。
+- **新存储额度**：普通 Google One 新方案的存储上限替代原方案，不是把两个套餐的容量相加；特殊赠送额度另看账户详情。
+- **下次扣费与降档时间**：Google One 常规降档在当前账期结束后生效。原来通过 Apple 或合作伙伴订阅的，要从原渠道或原购买应用查看可用的变更入口，避免重复开通。
+
+打算不再续费 AI Pro，或换回较小的存储套餐时，先在 Google One 的“存储空间”查看已用容量；有家庭共享的也应核对家庭用量。若超过新上限，Gmail 收发、云端硬盘新增文件和 Google 相册备份都可能受限。重要文件宜先备份，再决定保留哪档会员。长期超额还有内容可能被删除的风险，不要把“取消订阅后文件不会立刻消失”理解为永久保留。
+
+以上变更与存储规则于 2026 年 12 月 28 日对照 [Google One 官方方案管理说明](https://support.google.com/googleone/answer/9003633) 和 [购买、取消及退款规则](https://support.google.com/googleone/answer/2736362?hl=en-en) 核对，具体退款与生效日以原付款渠道和账户显示为准。
 
 ## 三、付款后到哪儿看会员？
 
